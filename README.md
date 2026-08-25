@@ -121,6 +121,3 @@ As an AI/ML engineer, I focus on reliable model delivery, data-driven pipelines,
 </p>
 
 ---
-
-⭐ _Building intelligence, one model at a time._  
-— **Antonio Gaskin** 🧠
